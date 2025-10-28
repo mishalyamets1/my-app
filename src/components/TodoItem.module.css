@@ -1,0 +1,36 @@
+.todo__item{
+  display: flex;
+  align-items: center; 
+  width: 600px;
+  height: 50px;
+  border: 2px solid blue;
+  text-decoration: none;
+  margin-top: 20px;
+  text-align: left;
+  line-height: 50px;
+  padding-left: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  transition: 0.3s all ease;
+
+}
+.todo__item:hover{
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  border: 2px solid darkblue;
+}
+.todo__text {
+  flex: 1;
+  padding-right: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todo__text_completed {
+  text-decoration: line-through;
+  color: green;
+} 

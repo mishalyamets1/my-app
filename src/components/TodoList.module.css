@@ -1,0 +1,7 @@
+.todo__list{
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 30px; 
+}

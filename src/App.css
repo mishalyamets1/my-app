@@ -1,38 +1,64 @@
 .App {
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header_name{
+  margin:30px;
+  font-size: 30px;
+}
+.filter__btns {
+  margin-top: 20px;
+  
+}
+.inputRow {
+  display: flex;
+  justify-content: center;     /* центрируем всю строку */
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* чтобы кнопка "Сохранить" прилипала к правому краю инпута */
+.inputRow button {
+  margin-left: 8px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.filter__btns {
+  display: flex;
+  justify-content: center;    /* центрируем по горизонтали */
+  gap: 12px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 8px 0 16px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+.progressContainer{
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin: 10px 0 20px;
 }
+.progressBar{
+  width: 40%;
+  height: 16px;
+  background-color: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
 
-.App-link {
-  color: #61dafb;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.progressFill{
+  background-color: green; 
+  height: 100%;
+  width: 0;
+  transition: width 0.4s ease-in-out;
+}
+.progressText{
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold; 
 }
