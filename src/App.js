@@ -12,7 +12,7 @@ function App() {
   [
     {id: 1, title:" Сгонять в магаз", completed: false, editing: false},
     {id: 2, title:" Покушать", completed: false, editing: false},
-    {id: 3, title:" Пососать хуй", completed: false, editing: false},
+    {id: 3, title:" Поучить фронт", completed: false, editing: false},
   ] 
 })
   const [searchQuery, setSearchQuery] = useState('')
